@@ -1,0 +1,43 @@
+{
+  "name": "pntt",
+  "version": "0.4.0",
+  "description": "",
+  "main": "desktop.cjs",
+  "scripts": {
+    "test": "tsx --test tests/*.test.ts",
+    "dev": "vite",
+    "build": "vue-tsc --noEmit && vite build && node scripts/offline.mjs",
+    "windows": "npm run build && node scripts/windows.mjs",
+    "preview": "vite preview"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/wang1o8/PNTT.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "UNLICENSED",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/wang1o8/PNTT/issues"
+  },
+  "homepage": "https://github.com/wang1o8/PNTT#readme",
+  "dependencies": {
+    "idb-keyval": "^6.3.0",
+    "phaser": "3.90",
+    "vue": "^3.5.48"
+  },
+  "devDependencies": {
+    "@electron/packager": "^18.4.4",
+    "@types/node": "^26.6.12",
+    "@vitejs/plugin-vue": "^5.2.4",
+    "electron": "^39.8.10",
+    "playwright": "^1.66.1",
+    "prettier": "^3.10.3",
+    "tsx": "^4.23.16",
+    "typescript": "^5.9.3",
+    "vite": "^6.4.6",
+    "vue-tsc": "^3.4.4"
+  },
+  "private": true
+}
