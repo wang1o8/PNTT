@@ -16,12 +16,20 @@ fight!:Combat
 controls!:FieldInput
 npc?:Figure
 items:{x:number,y:number,name:string,action:string,obj:Phaser.GameObjects.Container}[]=[]
-create(){
+async create(){
 for(const key of ['actors','props']){
 const tex=this.textures.get(key),n=key==='actors'?4:3
 const xs=n===4?[0,310,615,927,1254]:[0,418,836,1254]
 const ys=n===4?[0,311,634,942,1254]:xs
 for(let y=0;y<n;y++)for(let x=0;x<n;x++)tex.add(y*n+x,0,xs[x],ys[y],xs[x+1]-xs[x],ys[y+1]-ys[y])
+}
+if(typeof document!=='undefined'&&document.fonts){
+await Promise.allSettled([
+document.fonts.load('400 18px "Noto Serif"'),
+document.fonts.load('700 18px "Noto Serif"'),
+document.fonts.load('italic 400 32px "Noto Serif"'),
+])
+await document.fonts.ready
 }
 this.controls=new FieldInput(this)
 ui.ready=true

@@ -26,7 +26,7 @@ const p=s.add.ellipse(x,y,3,11,c).setRotation(a+1.57).setDepth(810)
 s.tweens.add({targets:p,x:x+Math.cos(a)*r,y:y+Math.sin(a)*r,alpha:0,scale:.15,duration:200+Math.random()*210,onComplete:()=>p.destroy()})
 }}
 export function label(s:Phaser.Scene,x:number,y:number,t:string,color='#fff8c3',size=18){
-return s.add.text(x,y,t,{fontFamily:'Georgia, serif',fontSize:size+'px',fontStyle:'bold',color,stroke:'#102327',strokeThickness:4}).setOrigin(.5).setDepth(840)
+return s.add.text(x,y,t,{fontFamily:'"Noto Serif", Cambria, "Times New Roman", serif',fontSize:size+'px',fontStyle:'bold',color,stroke:'#102327',strokeThickness:4}).setOrigin(.5).setDepth(840)
 }
 export function float(s:Phaser.Scene,x:number,y:number,t:string,color?:string){
 const b=label(s,x,y,t,color,24)
